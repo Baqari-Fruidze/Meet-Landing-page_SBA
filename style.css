@@ -4,17 +4,218 @@
   box-sizing: border-box;
 }
 
-img {
-  max-width: 100%;
-  height: auto;
+body {
+  font-family: "Red Hat Display", Arial, sans-serif;
+  background-color: #fafafa;
 }
 
+button {
+  border-radius: 29px;
+  color: #fff;
+  padding: 16px 0;
+  font-family: inherit;
+  font-style: normal;
+  font-weight: 900;
+  line-height: 26px;
+  border: none;
+}
+
+header {
+  display: flex;
+  justify-content: center;
+  padding: 48px 0 54px;
+}
+
+.hero-tablet {
+  width: 110%;
+  height: auto;
+}
+.hero-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 48px;
+  overflow: hidden;
+}
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 24px;
+  align-items: center;
+  text-align: center;
+  max-width: 457px;
+}
+.hero-buttons-con {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: center;
+}
+
+.download-btn {
+  background: #4d96a9;
+  width: 62%;
+}
+.download-btn span {
+  color: #8fe3f9;
+  font-family: "Red Hat Display";
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 900;
+  line-height: 26px; /* 162.5% */
+}
+
+.info-btn {
+  background: #855fb1;
+  width: 45%;
+}
+.hero-content p {
+  color: #87879d;
+  text-align: center;
+  font-family: "Red Hat Display";
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 26px; /* 162.5% */
+}
+.hero-content h1 {
+  color: #28283d;
+  text-align: center;
+  font-family: "Red Hat Display";
+  font-size: 40px;
+  font-style: normal;
+  font-weight: 900;
+  line-height: 44px; /* 110% */
+}
+.section-divider {
+  margin-top: 64px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.line {
+  height: 84px;
+  border-right: 1px solid #87879d;
+  opacity: 0.25;
+}
+.number {
+  width: 56px;
+  height: 56px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid rgba(135, 135, 157, 0.25);
+  border-radius: 50%;
+  color: #87879d;
+  font-family: "Red Hat Display";
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 900;
+  line-height: 26px; /* 162.5% */
+  background-color: #fafafa;
+}
+.features-con {
+  max-width: 1110px;
+  padding: 0 24px;
+  margin: 70px auto 0;
+}
+.images-con {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+
+  gap: 20px;
+}
+.images-con img {
+  border-radius: 10px;
+  width: 100%;
+  display: block;
+}
+.features-con {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  max-width: 573px;
+  gap: 24px;
+}
+
+.features-con span {
+  color: #4d96a9;
+  font-family: "Red Hat Display";
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 900;
+  line-height: 26px; /* 162.5% */
+  letter-spacing: 4px;
+  text-transform: uppercase;
+}
+.features-con h2 {
+  color: #28283d;
+  text-align: center;
+  font-family: "Red Hat Display";
+  font-size: 32px;
+  font-style: normal;
+  font-weight: 900;
+  line-height: 36px; /* 112.5% */
+}
+.features-con p {
+  color: #87879d;
+  text-align: center;
+  font-family: "Red Hat Display";
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 26px; /* 162.5% */
+}
+.footer-divider {
+  position: relative;
+  z-index: 1;
+  margin-bottom: -28px;
+}
 .hero-left,
 .hero-right {
   display: none;
 }
 
+.footer-content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  text-align: center;
+  align-items: center;
+  max-width: 1110px;
+  margin: 0 auto;
+}
+.footer-content {
+  h2 {
+    color: #fafafa;
+    text-align: center;
+    font-family: "Red Hat Display";
+    font-size: 32px;
+    font-style: normal;
+    font-weight: 900;
+    line-height: 36px; /* 112.5% */
+  }
+}
+.footer-content p {
+  color: #fafafa;
+  text-align: center;
+  font-family: "Red Hat Display";
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 26px; /* 144.444% */
+}
+.footer-btn {
+  background: #855fb1;
+  width: 66%;
+}
 footer {
+  padding: 80px 40px;
+  background-repeat: no-repeat;
+  background-size: cover;
   background-image:
     linear-gradient(rgba(77, 150, 169, 0.85), rgba(77, 150, 169, 0.85)),
     url(./assets/mobile/image-footer.jpg);
