@@ -1,0 +1,21 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.hero-left,
+.hero-right {
+  display: none;
+}
+
+footer {
+  background-image:
+    linear-gradient(rgba(77, 150, 169, 0.85), rgba(77, 150, 169, 0.85)),
+    url(./assets/mobile/image-footer.jpg);
+}
